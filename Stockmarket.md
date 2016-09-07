@@ -1,6 +1,6 @@
 #O programie:
 
-Aplikacja StockMarket jest projektem na studia realizowanym w ramach przedmiotu "zaawansowane programowanie w javie" prowadzonego przez Politechnikę Łódzką.
+Aplikacja StockMarket jest projektem na studia realizowanym w ramach przedmiotu "zaawansowane programowanie w javie" prowadzonego przez Politechnikę Łódzką. Została zrealizowana przez 4 osobową grupę studentów.
 
 #Funkcjonalności:
 
